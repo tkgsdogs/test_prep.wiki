@@ -21,6 +21,53 @@ println()메소드는 괄호안의 변수를 출력하고 한줄을 띄우는것
 
 
 
+//확인하기
+
+대입연산자란 "=" 연산자
+
+연산자 우선순위란 연산자를 순위별로 나뉘어 무엇을 먼저 연산하는지 하는것?
+
+문자열을 연결하는 방법은"text" + "text"
+
+정수간의 나눗셈 연산시 주의 할 점은 연산자 우선순위이다.
+
+type mismatch는 대입하려는 값과 대입대항인 변수의 형태가 일치해야한다.
+
+int a = 2;
+double b = 2;
+int d = (int)10.4;
+double e = 2/3
+
+캐스팅은 개발자가 소스코드에 명시하여 변환하는 것을 뜻한다.
+
+String 을 int 로 바꾸려면 :
+
+	String five = "" + 5;
+
+
+int 를 String 으로 바꾸려면 :
+
+	int count = integer.parselnt("50")
+
+//연습문제
+package test;
+
+public class test_chamber {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		String name = "박재윤";
+		int age = 23;
+		double weight = 74.5;
+		boolean likecoffee = true;
+
+		System.out.println("이름 : " + name);
+		System.out.println("나이 : " + age);
+		System.out.println("체중 : " + weight);
+		System.out.println("커피를 좋앟나요?" + likecoffee);
+	}
+
+}
 
 
 
